@@ -33,6 +33,7 @@ namespace PlayniteLibraryExporter
                 genres = Names(game.Genres),
                 categories = Names(game.Categories),
                 tags = Names(game.Tags),
+                features = Names(game.Features),
                 lastActivity = FormatDateTime(game.LastActivity),
                 playtimeSeconds = Convert.ToInt64(game.Playtime),
                 added = FormatDateTime(game.Added),

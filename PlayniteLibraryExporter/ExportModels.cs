@@ -55,6 +55,8 @@ namespace PlayniteLibraryExporter
         public List<string> genres { get; set; }
         public List<string> categories { get; set; }
         public List<string> tags { get; set; }
+        /// <summary>Playnite's features (Local Co-op, Controller Support…), sorted like tags.</summary>
+        public List<string> features { get; set; }
         public string lastActivity { get; set; }
         public long playtimeSeconds { get; set; }
         public string added { get; set; }
