@@ -42,6 +42,10 @@
       "tags": [
         "Backlog"
       ],
+      "features": [
+        "Full Controller Support",
+        "Single Player"
+      ],
       "lastActivity": null,
       "playtimeSeconds": 3600,
       "added": "2026-06-05T00:00:00Z",
@@ -71,6 +75,7 @@
       ],
       "categories": [],
       "tags": [],
+      "features": [],
       "lastActivity": null,
       "playtimeSeconds": 0,
       "added": "2026-06-05T00:00:00Z",
